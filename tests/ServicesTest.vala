@@ -65,7 +65,7 @@ public struct FakeContract {
     public string icon;
 }
 
-[DBus (name = "io.elementary.Contractor")]
+[DBus (name = "org.orbylis.Contractor")]
 public class FakeContractor : Object {
     private int revision = 0;
     private string[] calls = {};
@@ -147,8 +147,8 @@ private class FakeDesktop {
                     Environment.get_variable ("DBUS_SESSION_BUS_ADDRESS"),
                     DBusConnectionFlags.AUTHENTICATION_CLIENT | DBusConnectionFlags.MESSAGE_BUS_CONNECTION);
                 connection.register_object ("/org/freedesktop/portal/desktop", portal);
-                connection.register_object ("/io/elementary/contractor", contractor);
-                foreach (var name in new string[] { "org.freedesktop.portal.Desktop", "io.elementary.Contractor" }) {
+                connection.register_object ("/org/orbylis/contractor", contractor);
+                foreach (var name in new string[] { "org.freedesktop.portal.Desktop", "org.orbylis.Contractor" }) {
                     connection.call_sync ("org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus",
                                           "RequestName", new Variant ("(su)", name, 0), null, DBusCallFlags.NONE, -1);
                 }
