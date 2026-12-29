@@ -4,12 +4,12 @@ foreach i : icon_sizes
     install_data(
         'icons' / i + '.svg',
         install_dir: get_option('datadir') / 'icons' / 'hicolor' / i + 'x' + i / 'apps',
-        rename: 'io.elementary.' + meson.project_name() + '.svg'
+        rename: 'org.orbylis.' + meson.project_name() + '.svg'
     )
     install_data(
         'icons' / i + '.svg',
         install_dir: get_option('datadir') / 'icons' / 'hicolor' / i + 'x' + i + '@2' / 'apps',
-        rename: 'io.elementary.' + meson.project_name() + '.svg'
+        rename: 'org.orbylis.' + meson.project_name() + '.svg'
     )
 endforeach
 
