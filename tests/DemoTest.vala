@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: LGPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  */
 
 // The demo's pages, driven as a person would.
@@ -371,7 +371,7 @@ int main (string[] args) {
     }
     Granite.init ();
 
-    var app = new Gtk.Application ("io.elementary.granite.DemoTest", ApplicationFlags.NON_UNIQUE);
+    var app = new Gtk.Application ("org.orbylis.granite.DemoTest", ApplicationFlags.NON_UNIQUE);
     try {
         app.register ();
     } catch (Error e) {

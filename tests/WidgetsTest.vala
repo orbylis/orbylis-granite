@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: LGPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  */
 
 // The widgets through their public API, as an app uses them.
@@ -470,7 +470,7 @@ int main (string[] args) {
     Test.init (ref args);
     Log.set_always_fatal (LogLevelFlags.LEVEL_ERROR | LogLevelFlags.LEVEL_CRITICAL);
 
-    var app = new Gtk.Application ("io.elementary.granite.Test", ApplicationFlags.NON_UNIQUE);
+    var app = new Gtk.Application ("org.orbylis.granite.Test", ApplicationFlags.NON_UNIQUE);
     try {
         app.register ();
     } catch (Error e) {

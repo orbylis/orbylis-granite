@@ -1,50 +1,50 @@
-* Mon Dec 28 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-17
+* Mon Dec 28 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-17
 - A header bar menu is one shape with the button it opens from
 
-* Mon Dec 28 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-16
-- Require oculus-stylesheet, the theme Granite 9 sets
+* Mon Dec 28 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-16
+- Require orbylis-stylesheet, the theme Granite 9 sets
 
-* Sun Dec 27 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-15
+* Sun Dec 27 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-15
 - Keep following the system back to light after it has been dark
 
-* Sun Dec 27 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-14
+* Sun Dec 27 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-14
 - Under the Tokyo theme, leave colors, corners and the accent to the system stylesheet
 
-* Sun Dec 27 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-13
+* Sun Dec 27 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-13
 - The Granite 7 look: controls from the system stylesheet
 
-* Sun Dec 27 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-12
+* Sun Dec 27 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-12
 - Stained Glass: flat pages are one pane of glass with their header
 
-* Sun Dec 27 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-11
+* Sun Dec 27 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-11
 - Stained Glass: keep tooltips dark and menus see-through
 
-* Sat Dec 26 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-10
+* Sat Dec 26 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-10
 - Stained Glass styles, loaded when the theme setting asks for them
 
-* Sat Dec 26 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-9
+* Sat Dec 26 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-9
 - Log no criticals when the description of a list item or switch button changes
 
-* Mon Dec 21 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-8
+* Mon Dec 21 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-8
 - Keep button text readable on toasts and other on-screen displays
 
-* Fri Dec 04 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-7
-- AppStream metadata: describe the component for Oculus Desktop instead of elementary OS
+* Fri Dec 04 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-7
+- AppStream metadata: describe the component for Orbylis Desktop instead of elementary OS
 
-* Fri Dec 04 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-6
+* Fri Dec 04 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-6
 - Ship the upstream license text with the package
 
-* Fri Dec 04 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-5
+* Fri Dec 04 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-5
 - Split development files into a -devel subpackage (SDK only; not installed on the system)
 
-* Fri Dec 04 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-4
-- AppStream metadata: serve screenshots from the Oculus repository and drop upstream issue links from release notes
+* Fri Dec 04 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-4
+- AppStream metadata: serve screenshots from the Orbylis repository and drop upstream issue links from release notes
 
-* Fri Dec 04 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-3
-- AppStream metadata: developer is the Oculus Desktop Project, crediting upstream work by elementary, Inc.
+* Fri Dec 04 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-3
+- AppStream metadata: developer is the Orbylis Desktop Project, crediting upstream work by elementary, Inc.
 
-* Fri Dec 04 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-2
-- AppStream metadata: drop elementary.io donation/translate/contact links; point homepage, help and bug tracker at Oculus Desktop
+* Fri Dec 04 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-2
+- AppStream metadata: drop elementary.io donation/translate/contact links; point homepage, help and bug tracker at Orbylis Desktop
 
-* Thu Dec 03 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 9.0.0-1
+* Thu Dec 03 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 9.0.0-1
 - Initial package from tag 9.0.0

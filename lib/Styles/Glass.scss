@@ -1,6 +1,6 @@
 // Stained Glass: Watson with translucent, blurred headers, sidebars and menus, stained with the accent color. It is the
 // whole of Watson with these rules over it, and StyleManager loads it in place of Watson's. The same look as
-// oculus-stylesheet's _glass.scss, for the apps that use Granite's styles.
+// orbylis-stylesheet's _glass.scss, for the apps that use Granite's styles.
 //
 // GTK asks the compositor to blur behind what has a backdrop-filter. A window is see-through only when it has the
 // "glass" style class, and then whatever is not a header or a sidebar has to be painted. A Granite.ToolBox paints its

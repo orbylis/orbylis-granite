@@ -32,7 +32,7 @@ msgstr "Build consistent and usable apps more quickly and easily"
 #, fuzzy
 msgid ""
 "A companion library for GTK and GLib that provides complex widgets and "
-"convenience methods designed for use in apps built for Oculus Desktop."
+"convenience methods designed for use in apps built for Orbylis Desktop."
 msgstr ""
 "Granite is a companion library for Gtk and GLib. Among other things, it "
 "provides complex widgets and convenience functions designed for use in apps "

@@ -13,7 +13,7 @@ namespace Granite {
      * Granite.Settings provides a way to share Pantheon desktop settings with applications.
      */
     public class Settings : Object {
-        private const string THEME_NAMESPACE = "io.elementary.settings-daemon.interface";
+        private const string THEME_NAMESPACE = "org.orbylis.settings-daemon.interface";
 
         private Gdk.RGBA? _accent_color = null;
 

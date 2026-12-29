@@ -37,7 +37,7 @@ msgstr "Drehevel appys kesson ha devnydhyadow moy snell hag es"
 #, fuzzy
 msgid ""
 "A companion library for GTK and GLib that provides complex widgets and "
-"convenience methods designed for use in apps built for Oculus Desktop."
+"convenience methods designed for use in apps built for Orbylis Desktop."
 msgstr ""
 "Lyverva goweth rag GTK ha GLib neb a brovi wijets komplek ha methodys es "
 "desinys rag devnydh yn appys gwrys rag elementary OS."

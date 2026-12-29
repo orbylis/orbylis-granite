@@ -31,7 +31,7 @@ msgstr "Construcció consistent i aplicacions amb usabilitat més ràpida i fàc
 #, fuzzy
 msgid ""
 "A companion library for GTK and GLib that provides complex widgets and "
-"convenience methods designed for use in apps built for Oculus Desktop."
+"convenience methods designed for use in apps built for Orbylis Desktop."
 msgstr ""
 "Una biblioteca complementària per a GTK i GLib que ofereix ginys complexos i "
 "mètodes de conveniència dissenyats per usar-los en aplicacions creades per a "

@@ -104,7 +104,7 @@ public class Granite.StyleManager : Object {
         update_color_scheme ();
 
         var icon_theme = Gtk.IconTheme.get_for_display (display);
-        icon_theme.add_resource_path ("/io/elementary/granite");
+        icon_theme.add_resource_path ("/org/orbylis/granite");
     }
 
     // Tokyo has its own colors, square corners and a hue of each accent, all set by its stylesheet. Under it Granite's
@@ -144,7 +144,7 @@ public class Granite.StyleManager : Object {
             gtk_settings.notify_property ("gtk-theme-name");
         }
 
-        var resource = "/io/elementary/granite/%s.css".printf (dark ? "Classic-dark" : "Classic");
+        var resource = "/org/orbylis/granite/%s.css".printf (dark ? "Classic-dark" : "Classic");
         if (resource != loaded_resource) {
             loaded_resource = resource;
             base_provider.load_from_resource (resource);

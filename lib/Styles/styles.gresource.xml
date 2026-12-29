@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/io/elementary/granite">
+  <gresource prefix="/org/orbylis/granite">
     <file alias="Classic.css" compressed="true">classic.css</file>
     <file alias="Classic-dark.css" compressed="true">classic-dark.css</file>
     <file compressed="true">Assets/color-wheel.png</file>
