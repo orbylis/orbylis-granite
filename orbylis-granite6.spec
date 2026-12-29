@@ -1,11 +1,11 @@
-# Granite 6 (GTK 3), a compat package for apps still on GTK 3. Current apps use Granite 9 (oculus-granite).
-Name:           oculus-granite6
+# Granite 6 (GTK 3), a compat package for apps still on GTK 3. Current apps use Granite 9 (orbylis-granite).
+Name:           orbylis-granite6
 Version:        6.3.0
 Release:        %autorelease -b 2
 Summary:        Granite 6 (GTK 3), a compat version of the Granite library
 # The library's sources carry these licenses; the metainfo file is CC0-1.0
 License:        LGPL-3.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later AND CC0-1.0
-URL:            https://github.com/oculus-desktop/oculus-granite
+URL:            https://github.com/orbylis/orbylis-granite
 # This spec lives in the source repository; the archive is "git archive" of the released commit
 Source0:        %{name}-%{version}.tar.gz
 
@@ -27,10 +27,10 @@ BuildRequires:  pkgconfig(gtk+-3.0)
 
 %description
 Granite is a companion library for GTK and GLib that provides widgets and
-convenience methods for Oculus Desktop apps. This is Granite 6, for GTK 3.
+convenience methods for Orbylis Desktop apps. This is Granite 6, for GTK 3.
 
 It originated at elementary OS (https://github.com/elementary/granite) and is
-now maintained by Oculus Desktop.
+now maintained by Orbylis Desktop.
 
 %package devel
 Summary:        Development files for %{name}

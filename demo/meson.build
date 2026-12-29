@@ -36,7 +36,7 @@ executable(
 
 if get_option('demo')
     install_data(
-        'io.elementary.granite.demo.desktop',
+        'org.orbylis.granite.demo.desktop',
         install_dir: join_paths(get_option('prefix'), get_option('datadir'), 'applications')
     )
 endif

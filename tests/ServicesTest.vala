@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: LGPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  */
 
 // Dates, colours, drawing, and everything that talks to the desktop over D-Bus, against stand-ins on a private bus.
@@ -486,7 +486,7 @@ private void test_launcher_badge () {
     Granite.Services.Application.set_progress.begin (0.25, () => done++);
     Granite.Services.Application.set_progress_visible.begin (true, () => done++);
     wait_for (() => done == 4 && badges.seen.size () == 4);
-    assert_cmpstr (badges.uri, CompareOperator.EQ, "application://io.elementary.granite.ServicesTest.desktop");
+    assert_cmpstr (badges.uri, CompareOperator.EQ, "application://org.orbylis.granite.ServicesTest.desktop");
     assert_true (badges.seen["count"].get_int64 () == 7);
     assert_true (badges.seen["count-visible"].get_boolean ());
     assert_cmpfloat (badges.seen["progress"].get_double (), CompareOperator.EQ, 0.25);
@@ -577,7 +577,7 @@ int main (string[] args) {
         desktop = new FakeDesktop ();
         desktop.portal.put ("org.freedesktop.appearance", "color-scheme", scheme (1));
         desktop.start ();
-        app = new Gtk.Application ("io.elementary.granite.ServicesTest", ApplicationFlags.NON_UNIQUE);
+        app = new Gtk.Application ("org.orbylis.granite.ServicesTest", ApplicationFlags.NON_UNIQUE);
         try {
             app.register ();
         } catch (Error e) {

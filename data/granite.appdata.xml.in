@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Copyright 2019–2021 elementary, Inc. <contact@elementary.io> -->
 <component>
-  <id>io.elementary.granite</id>
+  <id>org.orbylis.granite</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LGPL-3.0</project_license>
   <name>Granite</name>
   <summary>Build consistent and usable apps more quickly and easily</summary>
   <description>
-    <p>A companion library for GTK and GLib that provides complex widgets and convenience methods designed for use in apps built for Oculus Desktop.</p>
+    <p>A companion library for GTK and GLib that provides complex widgets and convenience methods designed for use in apps built for Orbylis Desktop.</p>
     <p>Based on upstream work by elementary, Inc.</p>
   </description>
   <releases>
@@ -177,6 +177,6 @@
   </releases>
   <compulsory_for_desktop>Pantheon</compulsory_for_desktop>
   <developer_name>elementary, Inc.</developer_name>
-  <url type="homepage">https://oculusdesktop.com/</url>
-  <url type="bugtracker">https://github.com/oculus-desktop/oculus-granite/issues</url>
+  <url type="homepage">https://orbylis.org/</url>
+  <url type="bugtracker">https://github.com/orbylis/orbylis-granite/issues</url>
 </component>

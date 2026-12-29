@@ -1,11 +1,11 @@
-* Sun Dec 13 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 6.3.0-1
+* Sun Dec 13 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 6.3.0-1
 - Follow upstream granite 6.3.0
 
-* Tue Dec 08 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 6.2.1-1
+* Tue Dec 08 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 6.2.1-1
 - Granite 6.2.1 from upstream master: reach Contractor under its io.elementary name
 
-* Fri Dec 04 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 6.2.0-2
+* Fri Dec 04 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 6.2.0-2
 - Ship the upstream license text with the package
 
-* Fri Dec 04 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 6.2.0-1
-- Initial package of granite 6.2.0 (GTK3) for the Oculus runtime, so GTK3 Pantheon apps can build and run
+* Fri Dec 04 2026 Orbylis Desktop <noreply@orbylis-desktop.invalid> - 6.2.0-1
+- Initial package of granite 6.2.0 (GTK3) for the Orbylis runtime, so GTK3 Pantheon apps can build and run

@@ -4,7 +4,7 @@
  */
 
 namespace Granite {
-    [DBus (name = "io.elementary.pantheon.AccountsService")]
+    [DBus (name = "org.orbylis.pantheon.AccountsService")]
     private interface Pantheon.AccountsService : Object {
         public abstract int prefers_color_scheme { owned get; set; }
     }
