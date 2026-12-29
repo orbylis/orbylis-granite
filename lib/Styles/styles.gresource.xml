@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/io/elementary/granite">
+  <gresource prefix="/org/orbylis/granite">
     <file alias="Granite-dark.css" compressed="true">granite-dark.css</file>
     <file alias="Granite.css" compressed="true">granite.css</file>
     <file alias="Gtk-dark.css" compressed="true">gtk-dark.css</file>

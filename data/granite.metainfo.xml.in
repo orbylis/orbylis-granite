@@ -11,18 +11,18 @@
   <name>Granite 7</name>
   <summary>Build consistent and usable apps more quickly and easily</summary>
   <description>
-    <p>A companion library for GTK and GLib that provides complex widgets and convenience methods designed for use in apps built for Oculus Desktop.</p>
+    <p>A companion library for GTK and GLib that provides complex widgets and convenience methods designed for use in apps built for Orbylis Desktop.</p>
     <p>Based on upstream work by elementary, Inc.</p>
   </description>
 
-  <url type="bugtracker">https://github.com/oculus-desktop/oculus-granite/issues</url>
-  <url type="help">https://oculusdesktop.com/help</url>
-  <url type="homepage">https://oculusdesktop.com/</url>
+  <url type="bugtracker">https://github.com/orbylis/orbylis-granite/issues</url>
+  <url type="help">https://orbylis.org/help</url>
+  <url type="homepage">https://orbylis.org/</url>
 
-  <developer id="com.oculusdesktop">
-    <name>Oculus Desktop Project</name>
+  <developer id="org.orbylis">
+    <name>Orbylis Desktop Project</name>
   </developer>
-  <project_group>Oculus Desktop</project_group>
+  <project_group>Orbylis Desktop</project_group>
 
   <releases>
     <release version="7.9.0" date="2026-12-11" urgency="medium">

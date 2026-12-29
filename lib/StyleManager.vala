@@ -75,7 +75,7 @@ public class Granite.StyleManager : Object {
         update_accent_color ();
 
         var icon_theme = Gtk.IconTheme.get_for_display (display);
-        icon_theme.add_resource_path ("/io/elementary/granite");
+        icon_theme.add_resource_path ("/org/orbylis/granite");
     }
 
     private void set_provider_for_display () {
@@ -109,13 +109,13 @@ public class Granite.StyleManager : Object {
 
             if (dark_provider == null) {
                 dark_provider = new Gtk.CssProvider ();
-                dark_provider.load_from_resource ("/io/elementary/granite/Granite-dark.css");
+                dark_provider.load_from_resource ("/org/orbylis/granite/Granite-dark.css");
             }
 
 #if INCLUDE_GTK_STYLESHEETS
             if (gtk_dark_provider == null) {
                 gtk_dark_provider = new Gtk.CssProvider ();
-                gtk_dark_provider.load_from_resource ("/io/elementary/granite/Gtk-dark.css");
+                gtk_dark_provider.load_from_resource ("/org/orbylis/granite/Gtk-dark.css");
             }
 
             Gtk.StyleContext.add_provider_for_display (display, gtk_dark_provider, Gtk.STYLE_PROVIDER_PRIORITY_THEME + 1);
@@ -134,13 +134,13 @@ public class Granite.StyleManager : Object {
 
             if (base_provider == null) {
                 base_provider = new Gtk.CssProvider ();
-                base_provider.load_from_resource ("/io/elementary/granite/Granite.css");
+                base_provider.load_from_resource ("/org/orbylis/granite/Granite.css");
             }
 
 #if INCLUDE_GTK_STYLESHEETS
             if (gtk_base_provider == null) {
                 gtk_base_provider = new Gtk.CssProvider ();
-                gtk_base_provider.load_from_resource ("/io/elementary/granite/Gtk.css");
+                gtk_base_provider.load_from_resource ("/org/orbylis/granite/Gtk.css");
             }
 
             Gtk.StyleContext.add_provider_for_display (display, gtk_base_provider, Gtk.STYLE_PROVIDER_PRIORITY_THEME + 1);

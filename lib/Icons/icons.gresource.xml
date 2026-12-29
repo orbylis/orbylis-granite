@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/io/elementary/granite">
+  <gresource prefix="/org/orbylis/granite">
     <file alias="scalable/actions/adw-entry-apply-symbolic.svg" compressed="true" preprocess="xml-stripblanks">scalable/check-checked.svg</file>
     <file alias="scalable/actions/adw-expander-arrow-symbolic.svg" compressed="true" preprocess="xml-stripblanks">scalable/pan-up-symbolic.svg</file>
     <file alias="scalable/actions/adw-external-link-symbolic.svg" compressed="true" preprocess="xml-stripblanks">scalable/adw-external-link-symbolic.svg</file>
@@ -61,7 +61,7 @@
     <file alias="16x16@2/status/emblem-warning.svg" compressed="true" preprocess="xml-stripblanks">16/emblem-warning.svg</file>
   </gresource>
 
-  <gresource prefix="/io/elementary/granite/scalable/categories">
+  <gresource prefix="/org/orbylis/granite/scalable/categories">
     <file alias="appointment-symbolic.svg" compressed="true" preprocess="xml-stripblanks">scalable/appointment-symbolic.svg</file>
     <file alias="office-calendar-symbolic.svg" compressed="true" preprocess="xml-stripblanks">scalable/office-calendar-symbolic.svg</file>
 

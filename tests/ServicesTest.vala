@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: LGPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop
  */
 
 // Everything that talks to the desktop over D-Bus, against stand-ins on a private bus.
@@ -141,7 +141,7 @@ public class FakeAccounts : Object {
     }
 }
 
-[DBus (name = "io.elementary.pantheon.AccountsService")]
+[DBus (name = "org.orbylis.pantheon.AccountsService")]
 public class FakeUser : Object {
     public int prefers_color_scheme { get; set; default = 1; }
 }
@@ -173,7 +173,7 @@ private class FakeDesktop {
                     changed.add ("{sv}", "PrefersColorScheme", new Variant.int32 (user.prefers_color_scheme));
                     try {
                         connection.emit_signal (null, FakeAccounts.USER_PATH, "org.freedesktop.DBus.Properties",
-                            "PropertiesChanged", new Variant ("(sa{sv}as)", "io.elementary.pantheon.AccountsService",
+                            "PropertiesChanged", new Variant ("(sa{sv}as)", "org.orbylis.pantheon.AccountsService",
                             changed, null));
                     } catch (Error e) {
                         error ("%s", e.message);
@@ -280,7 +280,7 @@ private void test_color_scheme_without_portal () {
         try {
             var bus = Bus.get_sync (BusType.SYSTEM);
             bus.call.begin ("org.freedesktop.Accounts", FakeAccounts.USER_PATH, "org.freedesktop.DBus.Properties",
-                            "Set", new Variant ("(ssv)", "io.elementary.pantheon.AccountsService",
+                            "Set", new Variant ("(ssv)", "org.orbylis.pantheon.AccountsService",
                             "PrefersColorScheme", new Variant.int32 (2)), null, DBusCallFlags.NONE, -1);
         } catch (Error e) {
             error ("%s", e.message);
@@ -502,7 +502,7 @@ private void test_launcher_badge () {
     Granite.Services.Application.set_progress.begin (0.25, () => done++);
     Granite.Services.Application.set_progress_visible.begin (true, () => done++);
     wait_for (() => done == 4 && badges.seen.size () == 4);
-    assert_cmpstr (badges.uri, CompareOperator.EQ, "application://io.elementary.granite.ServicesTest.desktop");
+    assert_cmpstr (badges.uri, CompareOperator.EQ, "application://org.orbylis.granite.ServicesTest.desktop");
     assert_true (badges.seen["count"].get_int64 () == 7);
     assert_true (badges.seen["count-visible"].get_boolean ());
     assert_cmpfloat (badges.seen["progress"].get_double (), CompareOperator.EQ, 0.25);
@@ -625,7 +625,7 @@ int main (string[] args) {
     // Made only here: a subprocess looks at what happens without one
     Gtk.Application? app = null;
     if (!Test.subprocess ()) {
-        app = new Gtk.Application ("io.elementary.granite.ServicesTest", ApplicationFlags.NON_UNIQUE);
+        app = new Gtk.Application ("org.orbylis.granite.ServicesTest", ApplicationFlags.NON_UNIQUE);
         try {
             app.register ();
         } catch (Error e) {

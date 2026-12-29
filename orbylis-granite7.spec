@@ -1,11 +1,11 @@
-# Granite 7, a compat package for software not yet on Granite 9 (oculus-granite, the main branch).
-Name:           oculus-granite7
+# Granite 7, a compat package for software not yet on Granite 9 (orbylis-granite, the main branch).
+Name:           orbylis-granite7
 Version:        7.9.0
 Release:        %autorelease -b 4
 Summary:        Granite 7, a compat version of the Granite library
 # The library's sources carry these licenses; the metainfo file is CC0-1.0
 License:        LGPL-3.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later AND CC0-1.0
-URL:            https://github.com/oculus-desktop/oculus-granite
+URL:            https://github.com/orbylis/orbylis-granite
 # This spec lives in the source repository; the archive is "git archive" of the released commit
 Source0:        %{name}-%{version}.tar.gz
 
@@ -26,21 +26,21 @@ BuildRequires:  pkgconfig(gobject-introspection-1.0)
 BuildRequires:  pkgconfig(gtk4)
 BuildRequires:  pkgconfig(shumate-1.0)
 
-# This package was oculus-granite while that name was Granite 7
-Obsoletes:      oculus-granite < 7.9.0-4
+# This package was orbylis-granite while that name was Granite 7
+Obsoletes:      orbylis-granite < 7.9.0-4
 
 %description
 Granite is a companion library for GTK and GLib that provides widgets and
-convenience methods for Oculus Desktop apps. This is Granite 7.
+convenience methods for Orbylis Desktop apps. This is Granite 7.
 
 It originated at elementary OS (https://github.com/elementary/granite) and is
-now maintained by Oculus Desktop.
+now maintained by Orbylis Desktop.
 
 %package devel
 Summary:        Development files for %{name}
 Requires:       %{name}%{?_isa} = %{version}-%{release}
 Requires:       pkgconfig(gtk4)
-Obsoletes:      oculus-granite-devel < 7.9.0-4
+Obsoletes:      orbylis-granite-devel < 7.9.0-4
 
 %description devel
 Headers, pkg-config, Vala and GIR files for building against %{name}.
