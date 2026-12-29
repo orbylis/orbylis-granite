@@ -65,8 +65,8 @@ xvfb-run -a dbus-run-session -- meson test -C %{_vpath_builddir} --print-errorlo
 %{_libdir}/libgranite-7.so.7
 %{_libdir}/libgranite-7.so.7.9.0
 %{_libdir}/girepository-1.0/Granite-7.0.typelib
-%{_datadir}/icons/hicolor/48x48/apps/io.elementary.granite-7.svg
-%{_datadir}/icons/hicolor/48x48@2/apps/io.elementary.granite-7.svg
+%{_datadir}/icons/hicolor/48x48/apps/org.orbylis.granite-7.svg
+%{_datadir}/icons/hicolor/48x48@2/apps/org.orbylis.granite-7.svg
 %{_metainfodir}/granite-7.metainfo.xml
 
 %files devel

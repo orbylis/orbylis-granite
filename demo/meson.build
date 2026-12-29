@@ -46,7 +46,7 @@ applications_dir = join_paths(
 )
 
 install_data(
-    'io.elementary.granite-7.demo.desktop',
+    'org.orbylis.granite-7.demo.desktop',
     install_dir: applications_dir
 )
 
