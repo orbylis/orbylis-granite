@@ -63,6 +63,9 @@ namespace Granite {
         }
 
         private static GLib.Once<Granite.Settings> instance;
+        /**
+         * Returns the shared {@link Granite.Settings}, creating it on the first call.
+         */
         public static unowned Granite.Settings get_default () {
             return instance.once (() => {
                 return new Granite.Settings ();

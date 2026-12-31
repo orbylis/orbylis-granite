@@ -16,6 +16,11 @@ public class Granite.BackButton : Gtk.Button {
      */
     public new string label { get; set; }
 
+    /**
+     * Creates a new BackButton with the given label.
+     *
+     * @param label the text shown beside the arrow
+     */
     public BackButton (string label) {
         Object (label: label);
     }

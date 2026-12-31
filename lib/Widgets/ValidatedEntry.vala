@@ -39,9 +39,21 @@ public class Granite.ValidatedEntry : Gtk.Entry {
      * Whether or not text is considered valid input
      */
     public bool is_valid { get; set; default = false; }
+    /**
+     * The fewest characters the text must have to be valid. It is checked when the text changes.
+     */
     public int min_length { get; set; default = 0; }
+    /**
+     * A regular expression the text must also match to be valid, or null to check only the length.
+     * It is checked when the text changes.
+     */
     public Regex regex { get; construct set; default = null; }
 
+    /**
+     * Creates a ValidatedEntry that sets its own validity by matching the text against a regular expression.
+     *
+     * @param regex_arg the expression valid text must match
+     */
     public ValidatedEntry.from_regex (Regex regex_arg) {
         Object (regex: regex_arg);
     }

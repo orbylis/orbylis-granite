@@ -9,13 +9,31 @@
  * Optionally it can contain a secondary {@link Gtk.Label} to provide additional context
  */
 public class Granite.HeaderLabel : Gtk.Widget {
+    /**
+     * The text size of a {@link Granite.HeaderLabel}. Each value stands for a title style class.
+     */
     [Version (since = "7.7.0")]
     public enum Size {
+        /**
+         * The largest size, with the title-1 style class.
+         */
         H1,
+        /**
+         * The second size, with the title-2 style class.
+         */
         H2,
+        /**
+         * The third size, with the title-3 style class.
+         */
         H3,
+        /**
+         * The smallest size and the default, with the title-4 style class.
+         */
         H4;
 
+        /**
+         * Returns the style class of this size.
+         */
         public string to_string () {
             switch (this) {
                 case H1:
