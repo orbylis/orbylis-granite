@@ -71,8 +71,7 @@ xvfb-run -a dbus-run-session -- meson test -C %{_vpath_builddir} --print-errorlo
 
 %files -f granite-9.lang
 %license COPYING
-%{_libdir}/libgranite-9.so.9
-%{_libdir}/libgranite-9.so.9.0.0
+%{_libdir}/libgranite-9.so.0
 %{_libdir}/girepository-1.0/Granite-9.0.typelib
 %{_datadir}/icons/Granite/
 %{_datadir}/icons/hicolor/48x48/apps/org.orbylis.granite-9.svg

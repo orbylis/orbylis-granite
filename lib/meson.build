@@ -83,7 +83,7 @@ libgranite = library(
     vala_args: ['--vapi-comments'],
     vala_gir: granite_gir,
 
-    version: meson.project_version(),
+    version: '0',
     install: true,
     install_dir: [true, include_dir, true, true],
 )
