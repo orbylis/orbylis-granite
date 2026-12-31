@@ -12,7 +12,6 @@ namespace Granite.Widgets {
     /**
      * This widget is a multiple option modal switch
      *
-     * {{../doc/images/ModeButton.png}}
      */
     public class ModeButton : Gtk.Box {
 
@@ -24,8 +23,17 @@ namespace Granite.Widgets {
             }
         }
 
+        /**
+         * Emitted when an item is added, with its index and widget.
+         */
         public signal void mode_added (int index, Gtk.Widget widget);
+        /**
+         * Emitted when an item is removed, with its index and widget.
+         */
         public signal void mode_removed (int index, Gtk.Widget widget);
+        /**
+         * Emitted with the widget of the newly selected item when the selection changes.
+         */
         public signal void mode_changed (Gtk.Widget widget);
 
         /**

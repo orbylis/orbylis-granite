@@ -123,6 +123,11 @@ namespace Granite.Widgets {
             calendar.grab_focus ();
         }
 
+        /**
+         * Sets where the calendar popover points. Override it to move the popover.
+         *
+         * @param rect the area to point to, relative to the entry
+         */
         protected virtual void position_dropdown (out Gdk.Rectangle rect) {
             Gtk.Allocation size;
             get_allocation (out size);

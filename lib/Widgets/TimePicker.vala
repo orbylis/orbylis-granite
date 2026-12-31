@@ -259,6 +259,9 @@ namespace Granite.Widgets {
             popover.show_all ();
         }
 
+        /**
+         * Sets x and y to -1. TimePicker itself does not call it.
+         */
         [Version (deprecated = true, deprecated_since = "5.2.0")]
         protected virtual void position_dropdown (out int x, out int y) {
             x = -1;

@@ -9,7 +9,6 @@
  *
  * Granite.SeekBar will get the style class .seek-bar
  *
- * {{../doc/images/SeekBar.png}}
  *
  * ''Example''<<BR>>
  * {{{
@@ -118,8 +117,8 @@ public class Granite.SeekBar : Gtk.Grid {
     private double _playback_duration;
     private double _playback_progress;
 
-    /*
-     * The time of the full duration of the playback.
+    /**
+     * The full length of the playback, in seconds.
      */
     public double playback_duration {
         get {
@@ -137,8 +136,8 @@ public class Granite.SeekBar : Gtk.Grid {
         }
     }
 
-    /*
-     * The progression of the playback as a decimal from 0.0 to 1.0.
+    /**
+     * How far the playback is, from 0.0 to 1.0.
      */
     public double playback_progress {
         get {
@@ -160,34 +159,36 @@ public class Granite.SeekBar : Gtk.Grid {
         }
     }
 
-    /*
-     * If the pointer is grabbing the scale button.
+    /**
+     * Whether the pointer button is held on the scale.
      */
     public bool is_grabbing { get; private set; default = false; }
 
-    /*
-     * If the pointer is hovering over the scale.
+    /**
+     * Whether the pointer is over the scale.
      */
     public bool is_hovering { get; private set; default = false; }
 
-    /*
-     * The left label that displays the time progressed.
+    /**
+     * The label on the left, with the time played.
      */
     public Gtk.Label progression_label { get; construct set; }
 
-    /*
-     * The right label that displays the total duration time.
+    /**
+     * The label on the right, with the full length.
      */
     public Gtk.Label duration_label { get; construct set; }
 
-    /*
-     * The time of the full duration of the playback.
+    /**
+     * The scale that shows and sets the progress.
      */
     public Gtk.Scale scale { get; construct set; }
 
-    /*
-     * Creates a new SeekBar with a fixed playback duration.
-     * */
+    /**
+     * Creates a new SeekBar.
+     *
+     * @param playback_duration the full length of the playback, in seconds
+     */
     public SeekBar (double playback_duration) {
         Object (playback_duration: playback_duration);
     }

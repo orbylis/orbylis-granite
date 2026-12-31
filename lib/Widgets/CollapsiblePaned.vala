@@ -3,13 +3,37 @@
  * SPDX-License-Identifier: LGPL-3.0-or-later
  */
 
+/**
+ * Which pane of a {@link Granite.Widgets.CollapsiblePaned} collapses when the separator is double-clicked.
+ */
 public enum Granite.CollapseMode {
+    /**
+     * Neither pane collapses.
+     */
     NONE = 0,
+    /**
+     * The left pane; the same as FIRST.
+     */
     LEFT = 1,
+    /**
+     * The top pane; the same as FIRST.
+     */
     TOP = 1,
+    /**
+     * The first pane.
+     */
     FIRST = 1,
+    /**
+     * The right pane; the same as LAST.
+     */
     RIGHT = 2,
+    /**
+     * The bottom pane; the same as LAST.
+     */
     BOTTOM = 2,
+    /**
+     * The last pane.
+     */
     LAST = 2
 }
 
@@ -21,6 +45,9 @@ namespace Granite.Widgets {
      */
     [Version (deprecated = true, deprecated_since = "5.5.0", replacement = "Gtk.Paned")]
     public class CollapsiblePaned : Gtk.Paned {
+        /**
+         * Which pane a double click on the separator collapses or restores.
+         */
         public CollapseMode collapse_mode { get; set; default = CollapseMode.NONE; }
         //public signal void shrink(); //TODO: Make the default action overwritable
         //public new signal void expand(int saved_state); //TODO same
@@ -28,6 +55,11 @@ namespace Granite.Widgets {
         private int saved_state = 10;
         private uint last_click_time = 0;
 
+        /**
+         * Creates a new CollapsiblePaned.
+         *
+         * @param orientation the direction in which the two panes are laid out
+         */
         public CollapsiblePaned (Gtk.Orientation orientation) {
             this.orientation = orientation;
         }

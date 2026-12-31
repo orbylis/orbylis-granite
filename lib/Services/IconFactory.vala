@@ -6,6 +6,9 @@
  */
 
 namespace Granite.Services {
+    /**
+     * The shared instance that {@link Granite.Services.IconFactory.get_default} returns, once made.
+     */
     public static IconFactory? icon_factory = null;
 
     /**
@@ -16,10 +19,16 @@ namespace Granite.Services {
 
         private Gtk.IconTheme icon_theme;
 
+        /**
+         * Creates a new IconFactory that looks up icons in the default icon theme.
+         */
         public class IconFactory () {
             icon_theme = Gtk.IconTheme.get_default ();
         }
 
+        /**
+         * Returns the shared IconFactory, creating it on the first call.
+         */
         public static IconFactory get_default () {
             if (icon_factory != null)
                 return icon_factory;

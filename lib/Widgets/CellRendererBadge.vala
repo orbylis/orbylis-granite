@@ -11,12 +11,14 @@
  * it might be used to show how much songs are in a playlist or how much updates
  * are available.
  *
- * {{../doc/images/cellrendererbadge.png}}
  *
  * @since 0.2
  */
 public class Granite.Widgets.CellRendererBadge : Gtk.CellRenderer {
 
+    /**
+     * The text shown in the badge.
+     */
     public string text { get; set; default = ""; }
 
     private Pango.Rectangle text_logical_rect;
@@ -25,6 +27,9 @@ public class Granite.Widgets.CellRendererBadge : Gtk.CellRenderer {
     private Gtk.Border padding;
     private Gtk.Border border;
 
+    /**
+     * Creates a new badge renderer.
+     */
     public CellRendererBadge () {
     }
 

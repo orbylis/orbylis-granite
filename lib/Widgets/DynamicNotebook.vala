@@ -20,6 +20,9 @@
 
 namespace Granite {
     // https://bugzilla.gnome.org/show_bug.cgi?id=767718
+    /**
+     * Called when a closed tab is dropped from the list of tabs that can be restored, so the app can free what it kept for it.
+     */
     public delegate void WidgetsDroppedDelegate ();
 }
 
@@ -66,6 +69,9 @@ namespace Granite.Widgets {
      */
     public class Tab : Gtk.EventBox {
         Gtk.Label _label;
+        /**
+         * The text shown in the tab.
+         */
         public string label {
             get { return _label.label; }
 
@@ -85,6 +91,9 @@ namespace Granite.Widgets {
         }
 
         private bool _pinned = false;
+        /**
+         * Whether the tab is pinned: shown without its label and close button. A tab that is not pinnable cannot be pinned.
+         */
         public bool pinned {
             get { return _pinned; }
 
@@ -110,6 +119,9 @@ namespace Granite.Widgets {
         }
 
         private bool _pinnable = true;
+        /**
+         * Whether the tab can be pinned. Setting it to false unpins the tab.
+         */
         public bool pinnable {
             get { return _pinnable; }
             set {
@@ -153,6 +165,9 @@ namespace Granite.Widgets {
         public AccelLabel? new_window_label { get; construct; }
 
         internal TabPageContainer page_container;
+        /**
+         * The widget shown while the tab is current. It is moved out of any previous parent.
+         */
         public Gtk.Widget page {
             get {
                 return page_container.get_child ();
@@ -180,6 +195,9 @@ namespace Granite.Widgets {
         }
 
         internal Gtk.Image _icon;
+        /**
+         * The icon shown in the tab, or null for none.
+         */
         public GLib.Icon? icon {
             owned get { return _icon.gicon; }
             set { _icon.gicon = value; }
@@ -187,6 +205,9 @@ namespace Granite.Widgets {
 
         Gtk.Spinner _working;
         bool __working;
+        /**
+         * Whether the tab shows a spinner in place of its icon.
+         */
         public bool working {
             get { return __working; }
 
@@ -196,11 +217,17 @@ namespace Granite.Widgets {
             }
         }
 
+        /**
+         * Where the label is cut short when it does not fit.
+         */
         public Pango.EllipsizeMode ellipsize_mode {
             get { return _label.ellipsize; }
             set { _label.ellipsize = value; }
         }
 
+        /**
+         * The context menu of the tab.
+         */
         public Gtk.Menu menu { get; set; }
 
         private bool _closable = true;
@@ -461,6 +488,9 @@ namespace Granite.Widgets {
             update_close_button_visibility ();
         }
 
+        /**
+         * Asks the {@link Granite.Widgets.DynamicNotebook} holding the tab to close it.
+         */
         public void close () {
             closed ();
         }
@@ -594,7 +624,6 @@ namespace Granite.Widgets {
     * Tab bar widget designed for a variable number of tabs.
     * Supports showing a "New tab" button, restoring closed tabs, "pinning" tabs, and more.
     *
-    * {{../doc/images/DynamicNotebook.png}}
     */
     [Version (deprecated = true, deprecated_since = "6.2.1", replacement = "Hdy.Tabbar")]
     public class DynamicNotebook : Gtk.EventBox {
@@ -613,10 +642,10 @@ namespace Granite.Widgets {
             set { notebook.show_tabs = value; }
         }
 
+        bool _tabs_closable = true;
         /**
          * Hide the close buttons and disable closing of tabs
          */
-        bool _tabs_closable = true;
         public bool tabs_closable {
             get { return _tabs_closable; }
             set {
@@ -628,10 +657,10 @@ namespace Granite.Widgets {
             }
         }
 
+        bool _allow_drag = true;
         /**
          * Make tabs reorderable
          */
-        bool _allow_drag = true;
         public bool allow_drag {
             get { return _allow_drag; }
             set {
@@ -642,10 +671,10 @@ namespace Granite.Widgets {
             }
         }
 
+        bool _allow_new_window = false;
         /**
          * Allow creating new windows by dragging a tab out
          */
-        bool _allow_new_window = false;
         public bool allow_new_window {
             get { return _allow_new_window; }
             set {
@@ -656,10 +685,10 @@ namespace Granite.Widgets {
             }
         }
 
+        bool _allow_duplication = false;
         /**
          * Allow duplicating tabs
          */
-        bool _allow_duplication = false;
         public bool allow_duplication {
             get { return _allow_duplication; }
             set {
@@ -671,10 +700,10 @@ namespace Granite.Widgets {
             }
         }
 
+        bool _allow_restoring = false;
         /**
          * Allow restoring tabs
          */
-        bool _allow_restoring = false;
         public bool allow_restoring {
             get { return _allow_restoring; }
             set {
@@ -693,10 +722,10 @@ namespace Granite.Widgets {
             set { closed_tabs.max_restorable_tabs = value; }
         }
 
+        bool _add_button_visible = true;
         /**
          * Controls the '+' add button visibility
          */
-        bool _add_button_visible = true;
         public bool add_button_visible {
             get { return _add_button_visible; }
             set {
@@ -713,6 +742,9 @@ namespace Granite.Widgets {
         }
 
         bool _allow_pinning = false;
+        /**
+         * Whether tabs can be pinned.
+         */
         public bool allow_pinning {
             get { return _allow_pinning; }
             set {
@@ -725,6 +757,9 @@ namespace Granite.Widgets {
         }
 
         bool _force_left = true;
+        /**
+         * Whether pinned tabs are kept before the other tabs.
+         */
         public bool force_left {
             get { return _force_left; }
             set { _force_left = value; }
@@ -750,12 +785,18 @@ namespace Granite.Widgets {
          */
         public AccelLabel restore_tab_label { get; construct; }
 
+        /**
+         * The tab whose page is shown.
+         */
         public Tab current {
             get { return tabs.nth_data (notebook.get_current_page ()); }
             set { notebook.set_current_page (tabs.index (value)); }
         }
 
         GLib.List<Tab> _tabs;
+        /**
+         * The tabs, in the order they are shown.
+         */
         public GLib.List<Tab> tabs {
             get {
                 _tabs = new GLib.List<Tab> ();
@@ -766,14 +807,29 @@ namespace Granite.Widgets {
             }
         }
 
+        /**
+         * Tabs can be dragged between notebooks that have the same group name.
+         */
         public string group_name {
             get { return notebook.group_name; }
             set { notebook.group_name = value; }
         }
 
+        /**
+         * When the tab bar is shown.
+         */
         public enum TabBarBehavior {
+            /**
+             * The tab bar is always shown.
+             */
             ALWAYS = 0,
+            /**
+             * The tab bar is shown only when there is more than one tab.
+             */
             SINGLE = 1,
+            /**
+             * The tab bar is never shown.
+             */
             NEVER = 2
         }
 
@@ -806,15 +862,42 @@ namespace Granite.Widgets {
         private int tab_width = MAX_TAB_WIDTH;
         private bool wait_to_recalc_size = false;
 
+        /**
+         * Emitted when a tab has been added.
+         */
         public signal void tab_added (Tab tab);
+        /**
+         * Emitted when a tab has been removed.
+         */
         public signal void tab_removed (Tab tab);
         private Tab? old_tab; //stores a reference for tab_switched
+        /**
+         * Emitted when another tab becomes current. old_tab is null the first time.
+         */
         public signal void tab_switched (Tab? old_tab, Tab new_tab);
+        /**
+         * Emitted when a tab has moved to a new position.
+         */
         public signal void tab_reordered (Tab tab, int new_pos);
+        /**
+         * Emitted when a tab is dragged out of the notebook, so the app can put it in a new window at x, y.
+         */
         public signal void tab_moved (Tab tab, int x, int y);
+        /**
+         * Emitted when the user asks for a copy of a tab. The app makes and inserts the copy.
+         */
         public signal void tab_duplicated (Tab duplicated_tab);
+        /**
+         * Emitted when the user restores a closed tab, with its label, restore data and icon. The app makes and inserts the tab.
+         */
         public signal void tab_restored (string label, string data, GLib.Icon? icon);
+        /**
+         * Emitted when the user asks for a new tab. The app makes and inserts it.
+         */
         public signal void new_tab_requested ();
+        /**
+         * Emitted before a tab is closed. Return false to keep it open.
+         */
         public signal bool close_tab_requested (Tab tab);
 
         private Gtk.MenuItem new_tab_m;
@@ -1172,6 +1255,9 @@ namespace Granite.Widgets {
             recalc_size ();
         }
 
+        /**
+         * Removes a tab, without emitting close_tab_requested.
+         */
         public void remove_tab (Tab tab) {
             var pos = get_tab_position (tab);
 
@@ -1179,6 +1265,9 @@ namespace Granite.Widgets {
                 notebook.remove_page (pos);
         }
 
+        /**
+         * Switches to the next tab, going back to the first after the last.
+         */
         public void next_page () {
             if (this.notebook.page + 1 >= this.notebook.get_n_pages ()) {
                 this.notebook.page = 0;
@@ -1187,6 +1276,9 @@ namespace Granite.Widgets {
             }
         }
 
+        /**
+         * Switches to the previous tab, going to the last from the first.
+         */
         public void previous_page () {
             this.notebook.page = this.notebook.page - 1 < 0 ?
                                  this.notebook.page = this.notebook.get_n_pages () - 1 : this.notebook.page - 1;
@@ -1197,6 +1289,9 @@ namespace Granite.Widgets {
             notebook.show ();
         }
 
+        /**
+         * Returns the page widgets of all tabs.
+         */
         public new List<Gtk.Widget> get_children () {
             var list = new List<Gtk.Widget> ();
 
@@ -1207,28 +1302,50 @@ namespace Granite.Widgets {
             return list;
         }
 
+        /**
+         * Returns the position of a tab, or -1 if it is not in the notebook.
+         */
         public int get_tab_position (Tab tab) {
             return this.notebook.page_num (tab.page_container);
         }
 
+        /**
+         * Moves a tab to another position.
+         */
         public void set_tab_position (Tab tab, int position) {
             notebook.reorder_child (tab.page_container, position);
             tab_reordered (tab, position);
             recalc_order ();
         }
 
+        /**
+         * Returns the tab at a position, or null if there is none.
+         */
         public Tab? get_tab_by_index (int index) {
             return notebook.get_tab_label (notebook.get_nth_page (index)) as Tab;
         }
 
+        /**
+         * Returns the tab whose page is the given widget, or null if there is none.
+         */
         public Tab? get_tab_by_widget (Gtk.Widget widget) {
             return notebook.get_tab_label (widget.get_parent ()) as Tab;
         }
 
+        /**
+         * Returns the internal container that holds the page at a position, not the page widget itself.
+         */
         public Gtk.Widget get_nth_page (int index) {
             return notebook.get_nth_page (index);
         }
 
+        /**
+         * Adds a tab.
+         *
+         * @param tab a tab that is not already in the notebook
+         * @param index where to put it, or -1 for the end
+         * @return the position of the tab, or 0 if it was already in the notebook
+         */
         public uint insert_tab (Tab tab, int index) {
             return_val_if_fail (tabs.index (tab) < 0, 0);
 

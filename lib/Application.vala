@@ -12,10 +12,25 @@ namespace Granite {
     [Version (deprecated = true, deprecated_since = "0.5.0", replacement = "Gtk.Application")]
     public abstract class Application : Gtk.Application {
 
+        /**
+         * The data folder the app was built for; its locale subfolder holds the translations.
+         */
         public string build_data_dir;
+        /**
+         * The app's own data folder, from the build.
+         */
         public string build_pkg_data_dir;
+        /**
+         * The release name, from the build.
+         */
         public string build_release_name;
+        /**
+         * The version, from the build.
+         */
         public string build_version;
+        /**
+         * Extra version information, from the build.
+         */
         public string build_version_info;
 
         /**
@@ -37,6 +52,9 @@ namespace Granite {
          */
         [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
         public string app_copyright;
+        /**
+         * Years that the copyright extends to.
+         */
         [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
         public string app_years;
 
@@ -111,6 +129,9 @@ namespace Granite {
          */
         [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
         public string[] about_artists = {};
+        /**
+         * A description of the application for the about dialog.
+         */
         [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
         public string about_comments;
 
@@ -125,6 +146,9 @@ namespace Granite {
          */
         [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
         public string about_license;
+        /**
+         * The license type for the about dialog.
+         */
         [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
         public Gtk.License about_license_type;
 
@@ -181,13 +205,22 @@ namespace Granite {
             return -1;
         }
 
+        /**
+         * Whether debug logging was asked for on the command line.
+         */
         protected static bool DEBUG = false; // vala-lint=naming-convention
 
+        /**
+         * The command line options every Granite application takes.
+         */
         protected const OptionEntry[] options = { // vala-lint=naming-convention
             { "debug", 'd', 0, OptionArg.NONE, out DEBUG, "Enable debug logging", null },
             { null }
         };
 
+        /**
+         * Applies the command line options. Overrides should call this.
+         */
         protected virtual void set_options () {
 
             if (DEBUG) {

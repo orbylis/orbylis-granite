@@ -490,6 +490,7 @@ public class SourceList : Gtk.ScrolledWindow {
          */
         public bool collapsible { get; set; default = true; }
 
+        private bool _expanded = false;
         /**
          * Whether the item is expanded or not.
          *
@@ -510,7 +511,6 @@ public class SourceList : Gtk.ScrolledWindow {
          * @see Granite.Widgets.SourceList.is_item_expanded
          * @since 0.2
          */
-        private bool _expanded = false;
         public bool expanded {
             get { return _expanded || !collapsible; } // if not collapsible, always return true
             set {

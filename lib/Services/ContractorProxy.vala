@@ -158,6 +158,11 @@ namespace Granite.Services {
             ensure ();
         }
 
+        /**
+         * Returns the shared proxy, creating it and connecting to Contractor on the first call.
+         *
+         * @return the only {@link Granite.Services.ContractorProxy} of the process
+         */
         public static ContractorProxy get_instance () throws Error {
             if (instance == null)
                 instance = new ContractorProxy ();

@@ -3,6 +3,9 @@
  * SPDX-License-Identifier: LGPL-3.0-or-later
  */
 
+/**
+ * The level of a piece of text.
+ */
 [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
 public enum Granite.TextStyle {
     /**
@@ -57,7 +60,13 @@ public enum Granite.TextStyle {
  * Used with {@link Granite.Widgets.Utils.get_default_close_button_position}.
  */
 public enum Granite.CloseButtonPosition {
+    /**
+     * The close button is on the left.
+     */
     LEFT,
+    /**
+     * The close button is on the right.
+     */
     RIGHT
 }
 

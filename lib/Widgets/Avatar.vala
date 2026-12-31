@@ -39,6 +39,9 @@ public class Granite.Widgets.Avatar : Gtk.EventBox {
     private string? orig_filename = null;
     private int? orig_pixel_size = null;
 
+    /**
+     * The image shown, or null.
+     */
     public Gdk.Pixbuf? pixbuf { get; set; }
 
     /**

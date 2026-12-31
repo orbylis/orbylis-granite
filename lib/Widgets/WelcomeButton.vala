@@ -3,6 +3,9 @@
  * SPDX-License-Identifier: LGPL-3.0-or-later
  */
 
+/**
+ * A button with an icon, a title and a description, as used in {@link Granite.Widgets.Welcome}.
+ */
 public class Granite.Widgets.WelcomeButton : Gtk.Button {
 
     Gtk.Label button_title;
@@ -51,6 +54,13 @@ public class Granite.Widgets.WelcomeButton : Gtk.Button {
         }
     }
 
+    /**
+     * Creates a new WelcomeButton.
+     *
+     * @param image the icon, or null for none
+     * @param option_text the title
+     * @param description_text the description shown under the title
+     */
     public WelcomeButton (Gtk.Image? image, string option_text, string description_text) {
         Object (title: option_text, description: description_text, icon: image);
     }

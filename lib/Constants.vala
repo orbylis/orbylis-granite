@@ -4,36 +4,84 @@
  */
 
 namespace Granite.StyleClass {
+    /**
+     * Style class for badges.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Granite.STYLE_CLASS_BADGE")]
     public const string BADGE = "badge";
+    /**
+     * Style class for category expanders.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Granite.STYLE_CLASS_CATEGORY_EXPANDER")]
     public const string CATEGORY_EXPANDER = "category-expander";
+    /**
+     * Style class for content views.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
     public const string CONTENT_VIEW = "content-view";
+    /**
+     * Style class for content view windows.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
     public const string CONTENT_VIEW_WINDOW = "content-view-window";
+    /**
+     * Style class for composited windows.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
     public const string COMPOSITED = "composited";
+    /**
+     * Style class for decorated windows.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
     public const string DECORATED_WINDOW = "decorated-window";
+    /**
+     * Style class for first level headings.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Granite.STYLE_CLASS_H1_LABEL")]
     public const string H1_TEXT = "h1";
+    /**
+     * Style class for second level headings.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Granite.STYLE_CLASS_H2_LABEL")]
     public const string H2_TEXT = "h2";
+    /**
+     * Style class for third level headings.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Granite.STYLE_CLASS_H3_LABEL")]
     public const string H3_TEXT = "h3";
+    /**
+     * Style class for help buttons.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
     public const string HELP_BUTTON = "help_button";
+    /**
+     * Style class for overlay bars.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Granite.STYLE_CLASS_OVERLAY_BAR")]
     public const string OVERLAY_BAR = "overlay-bar";
+    /**
+     * Style class for popovers.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Gtk.STYLE_CLASS_POPOVER")]
     public const string POPOVER = "popover";
+    /**
+     * Style class for popover backgrounds.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
     public const string POPOVER_BG = "popover_bg";
+    /**
+     * Style class for source lists.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Granite.STYLE_CLASS_SOURCE_LIST")]
     public const string SOURCE_LIST = "source-list";
+    /**
+     * Style class for thin pane separators.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "")]
     public const string THIN_PANE_SEPARATOR = "sidebar-pane-separator";
+    /**
+     * Style class for titles.
+     */
     [Version (deprecated = true, deprecated_since = "0.4.2", replacement = "Gtk.STYLE_CLASS_TITLE")]
     public const string TITLE_TEXT = "title";
 }
@@ -44,6 +92,9 @@ namespace Granite {
      */
     public const string STYLE_CLASS_ACCENT = "accent";
 
+    /**
+     * Style class for avatars.
+     */
     [Version (deprecated = true, deprecated_since = "6.0.0", replacement = "")]
     public const string STYLE_CLASS_AVATAR = "avatar";
     /**
@@ -60,6 +111,9 @@ namespace Granite {
      * Can be combined with the style class ".collapsed" to further reduce the size of the shadow
      */
     public const string STYLE_CLASS_CARD = "card";
+    /**
+     * Style class for category expanders, as in a {@link Granite.Widgets.SourceList}.
+     */
     public const string STYLE_CLASS_CATEGORY_EXPANDER = "category-expander";
     /**
      * Style class for checkered backgrounds to represent transparency in images

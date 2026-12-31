@@ -9,17 +9,38 @@
  */
 [Version (deprecated = true, deprecated_since = "6.2.1", replacement = "Switchboard.SettingsPage")]
 public abstract class Granite.SettingsPage : Gtk.ScrolledWindow {
+    /**
+     * Holds the value of the icon_name property.
+     */
     protected string _icon_name;
+    /**
+     * Holds the value of the title property.
+     */
     protected string _title;
 
     /**
      * Used to display a status icon overlayed on the display_widget in a Granite.SettingsSidebar
      */
     public enum StatusType {
+        /**
+         * Shows the error emblem.
+         */
         ERROR,
+        /**
+         * Shows the disabled emblem.
+         */
         OFFLINE,
+        /**
+         * Shows the enabled emblem.
+         */
         SUCCESS,
+        /**
+         * Shows the warning emblem.
+         */
         WARNING,
+        /**
+         * Shows no status emblem.
+         */
         NONE
     }
 

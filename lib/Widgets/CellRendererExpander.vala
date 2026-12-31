@@ -13,8 +13,14 @@
  * @since 0.2
  */
 public class Granite.Widgets.CellRendererExpander : Gtk.CellRenderer {
+    /**
+     * Whether to draw the expander with the category expander style.
+     */
     public bool is_category_expander { get; set; default = false; }
 
+    /**
+     * Creates a new expander renderer.
+     */
     public CellRendererExpander () {
     }
 

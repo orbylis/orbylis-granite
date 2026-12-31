@@ -9,7 +9,6 @@
  *
  * It can be used to show an empty view or hiding a panel when this one is disabled.
  *
- * {{../doc/images/AlertView.png}}
  *
  * ''Example''<<BR>>
  * {{{
@@ -28,6 +27,9 @@
  * }}}
  */
 public class Granite.Widgets.AlertView : Gtk.Grid {
+    /**
+     * Emitted when the action button is clicked.
+     */
     public signal void action_activated ();
 
     /**

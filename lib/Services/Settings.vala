@@ -97,6 +97,9 @@ namespace Granite.Services {
         [Signal (no_recurse = true, run = "first", action = true, no_hooks = true, detailed = true)]
         public signal void changed ();
 
+        /**
+         * The {@link GLib.Settings} this object reads and writes.
+         */
         public GLib.Settings schema { get; construct; }
 
         /**

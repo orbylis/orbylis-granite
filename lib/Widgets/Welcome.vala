@@ -12,7 +12,6 @@
  *
  * Granite.Widgets.Welcome will get the style class `welcome`.
  *
- * {{../doc/images/Welcome.png}}
  *
  * ''Example''<<BR>>
  * {{{
@@ -51,6 +50,9 @@
  */
 public class Granite.Widgets.Welcome : Gtk.EventBox {
 
+    /**
+     * Emitted when one of the action buttons is clicked, with its index.
+     */
     public signal void activated (int index);
 
     /**

@@ -6,7 +6,6 @@
 /**
  * An horizontal bar showing the remaining amount of space.
  *
- * {{../doc/images/StorageBar.png}}
  *
  * ''Example''<<BR>>
  * {{{
@@ -36,14 +35,38 @@
  */
 [Version (deprecated = true, deprecated_since = "6.2.1")]
 public class Granite.Widgets.StorageBar : Gtk.Box {
+    /**
+     * A kind of content that takes space in a {@link Granite.Widgets.StorageBar}.
+     */
     public enum ItemDescription {
+        /**
+         * Anything not in another category; the same as FILES.
+         */
         OTHER,
+        /**
+         * Audio.
+         */
         AUDIO,
+        /**
+         * Videos.
+         */
         VIDEO,
+        /**
+         * Photos.
+         */
         PHOTO,
+        /**
+         * Apps.
+         */
         APP,
+        /**
+         * Files.
+         */
         FILES = OTHER;
 
+        /**
+         * Returns the style class of a category, or null for one with none.
+         */
         public static string? get_class (ItemDescription description) {
             switch (description) {
                 case ItemDescription.FILES:
@@ -61,6 +84,9 @@ public class Granite.Widgets.StorageBar : Gtk.Box {
             }
         }
 
+        /**
+         * Returns the translated name of a category.
+         */
         public static string get_name (ItemDescription description) {
             switch (description) {
                 case ItemDescription.AUDIO:
@@ -83,6 +109,9 @@ public class Granite.Widgets.StorageBar : Gtk.Box {
     }
 
     private uint64 _storage = 0;
+    /**
+     * The total space, in bytes.
+     */
     public uint64 storage {
         get {
             return _storage;
@@ -96,6 +125,9 @@ public class Granite.Widgets.StorageBar : Gtk.Box {
 
     private uint64 _total_usage = 0;
 
+    /**
+     * The used space, in bytes, no larger than the total.
+     */
     public uint64 total_usage {
         get {
             return _total_usage;
@@ -107,6 +139,9 @@ public class Granite.Widgets.StorageBar : Gtk.Box {
         }
     }
 
+    /**
+     * The margin at the start and end of the bar, in pixels.
+     */
     public int inner_margin_sides {
         get {
             return fillblock_box.margin_start;
