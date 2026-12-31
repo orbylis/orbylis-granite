@@ -82,6 +82,8 @@ libgranite = library(
 
     vala_header: 'granite-7.h',
     vala_vapi: 'granite-7.vapi',
+    # The API reference reads its descriptions from the installed vapi
+    vala_args: ['--vapi-comments'],
     vala_gir: granite_gir,
 
     version: meson.project_version(),

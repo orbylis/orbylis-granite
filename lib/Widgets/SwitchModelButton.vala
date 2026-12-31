@@ -27,6 +27,11 @@ public class Granite.SwitchModelButton : Gtk.ToggleButton {
      */
     public string? description { get; set; }
 
+    /**
+     * Creates a new SwitchModelButton with the given label.
+     *
+     * @param text the label of the button
+     */
     public SwitchModelButton (string text) {
         Object (text: text);
     }

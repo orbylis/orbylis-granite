@@ -13,7 +13,6 @@
  *
  * Granite.Widgets.Toast will get the style class .app-notification
  *
- * {{../doc/images/Toast.png}}
  */
 public class Granite.Toast : Gtk.Widget {
     /**
@@ -22,8 +21,17 @@ public class Granite.Toast : Gtk.Widget {
      */
     [Version (since = "7.5.0")]
     public enum DismissReason {
+        /**
+         * The Toast was shown for its full time.
+         */
         EXPIRED = 1,
+        /**
+         * The close button was clicked.
+         */
         CLOSED = 2,
+        /**
+         * The app withdrew it.
+         */
         WITHDRAWN = 3
     }
 

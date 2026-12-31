@@ -29,7 +29,6 @@
  *   message_dialog.destroy ();
  * }}}
  *
- * {{../doc/images/MessageDialog.png}}
  */
 public class Granite.MessageDialog : Granite.Dialog {
     /**

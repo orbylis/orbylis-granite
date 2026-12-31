@@ -10,18 +10,35 @@
  */
 [Version (since = "7.7.0")]
 public class Granite.Box : Gtk.Box {
+    /**
+     * How far apart the children of a {@link Granite.Box} are. Each value stands for a style class.
+     */
     [Version (since = "7.7.0")]
     public enum Spacing {
+        /**
+         * No spacing style class.
+         */
         NONE,
-        // Spacing between groups of related controls like {@link Gtk.CheckButton}
+        /**
+         * Spacing between groups of related controls like {@link Gtk.CheckButton}.
+         */
         HALF,
-        // Default box spacing
+        /**
+         * Default box spacing.
+         */
         SINGLE,
-        // Spacing between sections, usually also separated by a {@link Granite.HeaderLabel}
+        /**
+         * Spacing between sections, usually also separated by a {@link Granite.HeaderLabel}.
+         */
         DOUBLE,
-        // Tightly groups related controls like {@link Gtk.ToggleButton}
+        /**
+         * Tightly groups related controls like {@link Gtk.ToggleButton}.
+         */
         LINKED;
 
+        /**
+         * Returns the style class of this spacing, or an empty string for {@link Granite.Box.Spacing.NONE}.
+         */
         public string to_string () {
             switch (this) {
                 case HALF:
